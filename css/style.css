@@ -2,13 +2,21 @@
 /* Type selectors */
 /******************/
 
+:root {
+    --main-color: #333;
+}
+
 body {
     margin: 0;
     padding: 0;
     text-align: center;
-    color: #333;
+    color: var(--main-color);
     font-family: Roboto, Helvetica, Arial, sans-serif;
     font-size: 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Montserrat", sans-serif;
 }
 
 h1 {
@@ -32,7 +40,7 @@ h1 {
 /*******************/
 
 .course-summary {
-    border: 1px solid #333;
+    border: 1px solid var(--main-color);
     background-color: #eee;
     margin: 20px;
     padding: 20px;
@@ -52,4 +60,9 @@ h1 {
 .course-summary img {
     max-height: 140px;
     width: auto;
+}
+
+.course-summary img:hover {
+    box-shadow: 4px 4px 8px 0px var(--main-color);
+    transition: all 0.25s;
 }
